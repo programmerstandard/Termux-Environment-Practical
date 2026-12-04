@@ -72,7 +72,7 @@ pkg search '^<query>'
 pkg search '<query>$'
 ```
 
-## Search For Packages Whose Names Contain With The Query
+## Search For Packages Whose Names Contain In The Query
 
 ```bash
 pkg search '.+<query>.+'
