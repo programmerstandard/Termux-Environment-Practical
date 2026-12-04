@@ -11,7 +11,6 @@ If you get output similar like the output below, you can continue to the next un
 APT-Manual-Installed: yes
 ```
 
-
 # Uninstall emacs Binaries
 
 ```bash
