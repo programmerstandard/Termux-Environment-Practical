@@ -27,8 +27,9 @@ Use Termux's On Screen Extra Keys Row as substitute for Ctrl and Alt/Meta.
 
 | Action | Shortcut |
 |---|---|
-| Close Current File / Buffer. | C-x k |
 | Maximize Current Window (Delete Other Windows) | C-x 1 |
+| Switch to buffer | C-x b |
+| Close Current File / Buffer. | C-x k |
 | Undo/Redo | C-x u |
 
 ## Prefix C-x group 2
