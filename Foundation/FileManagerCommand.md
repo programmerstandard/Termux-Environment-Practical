@@ -108,3 +108,14 @@ ls -l <file-name.extension>
 ls -ld <directory-name/>
 ```
 
+## Get Files Count In Current Directory A
+
+```bash
+ls -la . | egrep -c "^-"
+```
+
+## Get Files Count In Current Directory B
+
+```bash
+find . maxdepth 1 -type f | wc -l
+```
