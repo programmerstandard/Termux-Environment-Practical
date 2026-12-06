@@ -119,3 +119,11 @@ ls -la . | egrep -c "^-" | xargs -i echo '{} files'
 ```bash
 find . -maxdepth 1 -type f | wc -l | xargs -i '{} files'
 ```
+
+**Expected Output**
+
+```
+100 files
+```
+
+**Note:** The output number depend on your files count in your current directory.
