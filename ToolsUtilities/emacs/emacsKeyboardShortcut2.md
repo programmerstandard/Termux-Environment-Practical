@@ -16,12 +16,13 @@ Use Termux's On Screen Extra Keys Row as substitute for Ctrl and Alt/Meta.
 
 | Action | Shortcut |
 |---|---|
-| Cancel A Command | C-g |
-| Execute An Extended Command | M-x |
 | Move Cursor backward one character (backward-char) | C-b |
 | Move Cursor forward one character (forward-char) | C-f |
+| Cancel A Command | C-g |
 | Search Backward | C-r |
 | Search Forward | C-s |
+| Cut text to clipboard / Kill the region (Move the selection text to the ring) | C-w |
+| Execute An Extended Command | M-x |
 
 ## Prefix C-x group 1
 
