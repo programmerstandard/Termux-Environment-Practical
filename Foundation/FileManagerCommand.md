@@ -111,11 +111,11 @@ ls -ld <directory-name/>
 ## Get Files Count In Current Directory A
 
 ```bash
-ls -la . | egrep -c "^-"
+ls -la . | egrep -c "^-" | xargs -i echo '{} files'
 ```
 
 ## Get Files Count In Current Directory B
 
 ```bash
-find . -maxdepth 1 -type f | wc -l
+find . -maxdepth 1 -type f | wc -l | xargs -i '{} files'
 ```
