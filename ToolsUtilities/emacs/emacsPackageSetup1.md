@@ -38,7 +38,24 @@ npm install -g vscode-langservers-extracted
 npm list -g --depth=0
 ```
 
+## Grant termux storage access
+
+```bash
+termux-setup-storage
+
+### Verification termux setup storage Has Installed 
+
+```bash
+ls  ~/storage/shared
+```
+
 ## Install emacs Package
+
+## Identify Your Configuration Location
+
+```bash
+ls -la ~ | grep emacs
+```
 
 ### Open emacs Configuration Files
 
