@@ -23,3 +23,9 @@ tlmgr info <package_name>
 ```bash
 tlmgr info amsmath
 ```
+
+## Update tlmgr Repository Metadata
+
+```bash
+tlmgr update --self
+```
