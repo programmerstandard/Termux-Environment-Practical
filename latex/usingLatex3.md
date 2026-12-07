@@ -49,7 +49,7 @@ emacs -nw ~/.emacs.d/init.el
   (add-hook 'LaTeX-mode-hook 'turn-on-reftex))
 ```
 
-* Save file with `C`-`x` `C`-`s`
-* Exit application with `C`-`x` `C`-`c`
+* Save file with `C-x` `C-s`
+* Exit application with `C-x` `C-c`
 * Open emacs using `emacs -nw`
 * Press `M-x` then type `package-refresh-contents`.
