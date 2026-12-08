@@ -1,5 +1,7 @@
 # Emacs Termux Package Setup 1
 
+For web development.
+
 ## Install NodeJs
 
 ```bash
@@ -59,9 +61,15 @@ ls -la ~ | grep emacs
 
 ### Open emacs Configuration Files
 
+If your path in `~/.emacs.d/`, you can do this following bash command:
+
 ```bash
 emacs -nw ~/.emacs.d/init.el
 ```
+
+**Note**
+
+You may change the `.emacs.d`
 
 ### Enable MELPA Package Repository
 
