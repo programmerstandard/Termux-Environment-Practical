@@ -2,8 +2,9 @@
 
 Useful Tutorial About Termux
 
-Termux combines powerful terminal emulation with an extensive Linux package
-collection.
+Termux combines powerful terminal emulation with an extensive Linux package collection.
+
+**Notes** : Learn guide for this repository is [Tutorial To Use This Repository](/TutorialToUseThisRepository.md)
 
 To read internal command list help, type:
 
@@ -34,8 +35,10 @@ help
 * https://medium.com/
 * https://www.colostate.edu/
 * https://www.freecodecamp.org/
+* https://www.geeksforgeeks.org/
 * https://www.gnu.org/manual/  
 * https://www.ibm.com/
+* https://www.linuxjournal.com/
 * https://www.utah.edu/
 
 ### Browser And Web Development 
