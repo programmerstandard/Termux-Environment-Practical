@@ -29,3 +29,24 @@ tlmgr info amsmath
 ```bash
 tlmgr update --self
 ```
+
+## Check Available LaTeX Packages Update
+
+```
+tlmgr update --list
+```
+
+then you may update a LaTeX package
+
+## Update A LaTeX Package 
+
+```bash
+tlmgr update <package_name>
+```
+
+**Example**
+
+
+```bash
+tlmgr update amsmath
+```
