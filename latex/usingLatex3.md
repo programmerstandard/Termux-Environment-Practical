@@ -37,6 +37,9 @@ emacs -nw ~/.emacs.d/init.el
 (require 'use-package)
 (setq use-package-always-ensure t)
 
+;; 2 Quality Of Life
+(menu-bar-mode -1)
+
 ;; Latex Package
 (use-package tex
   :ensure auctex

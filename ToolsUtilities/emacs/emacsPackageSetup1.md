@@ -44,6 +44,7 @@ npm list -g --depth=0
 
 ```bash
 termux-setup-storage
+```
 
 ### Verification termux setup storage Has Installed 
 
