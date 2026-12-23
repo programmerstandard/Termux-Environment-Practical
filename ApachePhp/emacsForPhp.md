@@ -7,19 +7,19 @@ pkg update && pkg upgrade
 
 type `y` if needed.{}
 
-# Check emacs Package Size
+## Check emacs Package Size
 
 ```bash
 pkg show emacs | grep Size
 ```
 
-# See What Will Installed With emacs Package 
+## See What Will Installed With emacs Package 
 
 ```bash
 pkg install --dry-run emacs
 ```
 
-# Install emacs Package 
+## Install emacs Package 
 
 ```bash
 pkg install emacs
