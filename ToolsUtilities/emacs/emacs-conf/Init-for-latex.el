@@ -10,10 +10,10 @@
 (setq use-package-always-ensure t)
 
 ;; --- 2. Basic Editor Settings for Termux ---
-(setq inhibit-startup-message t)
-(menu-bar-mode -1)
-(global-display-line-numbers-mode t)
-(global-font-lock-mode t)
+(setq inhibit-startup-message t) ; Disable startup screen
+(menu-bar-mode -1) ; Hide menu bar to save terminal space
+(global-display-line-numbers-mode t) ; Enable line numbers
+(global-font-lock-mode t) ; Enable syntax highlighting
 (xterm-mouse-mode 1)
 
 ;; --- 3. AUCTeX & RefTeX Configuration (.tex files) ---
