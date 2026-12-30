@@ -17,6 +17,12 @@
 
 1. Inside emacs `C-h P`
 2. After `Describe package`, type `org`.
-3. A *Help* buffer opens showing the Status (built-in or installed), Version, and Source path.
+3. A **Help** buffer opens showing the Status (built-in or installed), Version, and Source path.
 
+## Found In emacs Package List
+
+1. Press `M-x`, 
+2. then type `list-packages`
+3. Search with `C-s`, then to every search next again press `C-s`.
+4. To every previous search press `C-r`.
 
