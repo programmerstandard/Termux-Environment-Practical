@@ -13,4 +13,10 @@
 2. Press `C-u M-x`
 3. And run `org-version`.
 
+## Check The Loaded Org Mode Inside emacs' Help Buffer
+
+1. Inside emacs `C-h P`
+2. After `Describe package`, type `org`.
+3. A *Help* buffer opens showing the Status (built-in or installed), Version, and Source path.
+
 
