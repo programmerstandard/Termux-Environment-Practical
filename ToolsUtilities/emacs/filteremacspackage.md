@@ -20,7 +20,7 @@ Press M-x (Meta or Alt)
 Type `list-packages` and press `Enter`.
 ```
 
-### 4. To Switch To Other Buffer
+### 4. To Switch Between Other Buffer
 
 ```
 Press C-x b
